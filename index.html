@@ -77,7 +77,7 @@
         <div class="loaders"><div class="loader"><span>●</span> Vanilla</div><div class="loader"><span>●</span> Fabric</div><div class="loader"><span>●</span> Forge</div><div class="loader"><span>●</span> NeoForge</div><div class="loader"><span>●</span> Quilt</div></div>
       </section>
       <section id="download">
-        <div class="downloadbox"><div class="eyebrow">Начни играть</div><h2>Скачай KirchLauncher</h2><p>Установщик для Windows появится здесь после публикации релиза.<br>Сайт бесплатный — никаких подписок.</p>
+        <div class="downloadbox"><div class="eyebrow">Начни играть</div><h2>Скачай KirchLauncher</h2><p>Первая публичная версия KirchLauncher 0.6.5 уже доступна для Windows.<br>Скачивание бесплатное — никаких подписок.</p>
           <a class="primary" href="#" id="downloadBtn" aria-label="Скачать KirchLauncher">⬇ Скачать для Windows</a>
           <p class="notice" id="downloadNote">Скоро: Windows 10 / 11 · установщик .exe</p>
         </div>
@@ -86,7 +86,7 @@
         <div class="sectionhead"><div class="eyebrow">Вопросы</div><h2>Часто спрашивают</h2></div>
         <div class="faq">
           <details><summary>KirchLauncher бесплатный?</summary><p>Да. Сам лаунчер и сайт задуманы как бесплатный проект.</p></details>
-          <details><summary>Где скачать установщик?</summary><p>Когда будет опубликована готовая сборка, кнопка «Скачать» будет вести на страницу релиза.</p></details>
+          <details><summary>Где скачать установщик?</summary><p>Открой раздел «Скачать» и нажми кнопку, чтобы загрузить установщик Windows.</p></details>
           <details><summary>Нужен ли лицензионный Minecraft?</summary><p>Для доступа к официальным онлайн-сервисам Microsoft и лицензионным серверам нужна соответствующая учётная запись и лицензия. Соблюдай правила серверов и условия Minecraft.</p></details>
         </div>
       </section>
@@ -94,8 +94,8 @@
     <footer><div class="foot"><span>© 2026 KirchLauncher · Проект Kirch1k</span><span>Сделано для любителей Minecraft 💜</span></div></footer>
   </div>
   <script>
-    // Вставь сюда ссылку на опубликованный установщик, когда он будет готов.
-    const installerUrl = "";
+    // Прямая ссылка на установщик KirchLauncher 0.6.5.
+    const installerUrl = "https://github.com/kirch1kofficial/kirch1kofficial.github.io/releases/download/v0.6.5/KirchLauncher.Setup.0.6.5.exe";
     const button = document.getElementById("downloadBtn");
     const note = document.getElementById("downloadNote");
     if (installerUrl) {
@@ -105,7 +105,7 @@
     } else {
       button.addEventListener("click", (event) => {
         event.preventDefault();
-        note.textContent = "Установщик пока не опубликован. Он появится здесь после выхода релиза.";
+        note.textContent = "Не удалось открыть загрузку. Попробуй ещё раз или открой страницу релиза на GitHub.";
       });
     }
   </script>
